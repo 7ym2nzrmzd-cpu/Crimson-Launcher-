@@ -1,0 +1,17 @@
+name: CrimsonLauncher
+
+options:
+  bundleIdPrefix: com.crimson
+
+targets:
+  CrimsonLauncher:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - CrimsonLauncher
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.crimson.launcher
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
