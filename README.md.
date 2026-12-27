@@ -1,0 +1,19 @@
+Crimson Launcher
+
+A black and red Minecraft Java launcher project.
+
+Project status
+
+This is an early prototype. It is not yet a complete Minecraft launcher.
+
+Planned features
+
+* Black and red interface
+* Minecraft version selection
+* Mod management
+* User settings
+* iOS build workflow
+
+Important
+
+A Java runtime, Minecraft renderer, Microsoft authentication, and game launch engine still need to be implemented.
